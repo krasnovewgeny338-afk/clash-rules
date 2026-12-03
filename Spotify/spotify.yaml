@@ -121,3 +121,40 @@ payload:
   - DOMAIN-SUFFIX,afkarxyz.fun
   - DOMAIN-SUFFIX,lrclib.net
   - DOMAIN-SUFFIX,songstats.com
+  # ==============================================================================
+# ДОПОЛНЕНИЯ ДЛЯ SPOTIFLAC v5.2.7 (ВЕРИФИКАЦИЯ, РЕЗОЛВИНГ И СКАЧКА)
+# ==============================================================================
+# Загрузка через Deezer и короткие ссылки
+  - DOMAIN-SUFFIX,musicdl.me
+  - DOMAIN-SUFFIX,deezer.page.link
+# Кросс-платформенный резолвинг и верификация треков (ISRC / подбор ссылок)
+  - DOMAIN-SUFFIX,odesli.io
+  - DOMAIN-SUFFIX,unitune.art
+  - DOMAIN-SUFFIX,squigly.link
+# Amazon Music (если используется расширение amazon)
+  - DOMAIN-SUFFIX,music.amazon.com
+  - DOMAIN-SUFFIX,music.amazon.co
+  - DOMAIN-SUFFIX,music.amazon.de
+  - DOMAIN-SUFFIX,music.amazon.co.uk
+  - DOMAIN-SUFFIX,music.amazon.co.jp
+  - DOMAIN-SUFFIX,music.amazon.fr
+  - DOMAIN-SUFFIX,music.amazon.it
+  - DOMAIN-SUFFIX,music.amazon.es
+  - DOMAIN-SUFFIX,music.amazon.in
+  - DOMAIN-SUFFIX,music.amazon.com.br
+  - DOMAIN-SUFFIX,music.amazon.com.mx
+  - DOMAIN-SUFFIX,music.amazon.com.au
+  - DOMAIN,na.mesk.skill.music.a2z.com
+  - DOMAIN,na.web.skill.music.a2z.com
+  - DOMAIN,m.media-amazon.com
+# Apple Music (расширение apple-music + встроенный поиск/тексты)
+  - DOMAIN-SUFFIX,music.apple.com
+  - DOMAIN-SUFFIX,mzstatic.com
+  - DOMAIN-SUFFIX,lrc.red
+  - DOMAIN,lyrics.paxsenix.org
+  - DOMAIN,lyricsplus.prjktla.my.id
+  - DOMAIN,lyricsplus.binimum.org
+  - DOMAIN,lyrics-api.boidu.dev
+  - DOMAIN,lyrics.kugou.com
+  - DOMAIN,c.y.qq.com
+  - DOMAIN,y.qq.com
