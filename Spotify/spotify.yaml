@@ -17,7 +17,6 @@ payload:
   - DOMAIN-SUFFIX,spotilocal.com
   - DOMAIN-SUFFIX,spotifynewsroom.jp
   - DOMAIN-KEYWORD,spotify
-  - DOMAIN-SUFFIX,spotify.link
 # ==============================================================================
 # 2. SPOTIFY: СЕРВЕРЫ АУДИОПОТОКОВ, ОБЛОЖКИ И БЕЗОПАСНЫЙ CDN
 # (Точечные поддомены Akamai/Fastly, исключающие перехват стороннего интернета)
