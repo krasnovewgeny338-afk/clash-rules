@@ -39,7 +39,6 @@ payload:
 # Arkose Labs (FunCaptcha) — главный детектор IP и фингерпринта для OpenAI / ChatGPT
   - DOMAIN-SUFFIX,arkoselabs.com
 # Cloudflare Turnstile & Bot Management — защита от ботов для Claude и OpenAI
-  - DOMAIN,challenges.cloudflare.com
   - DOMAIN-SUFFIX,turnstile.cloudflare.com
   - DOMAIN-SUFFIX,cloudflareinsights.com
   - DOMAIN-SUFFIX,identrust.com
