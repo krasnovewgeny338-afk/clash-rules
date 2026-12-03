@@ -158,3 +158,6 @@ payload:
   - DOMAIN,lyrics.kugou.com
   - DOMAIN,c.y.qq.com
   - DOMAIN,y.qq.com
+  - DOMAIN,challenges.cloudflare.com
+  - DOMAIN-SUFFIX,turnstile.com
+  - DOMAIN-SUFFIX,hcaptcha.com
