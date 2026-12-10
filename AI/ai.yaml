@@ -18,19 +18,14 @@ payload:
 # Браузеры и голосовые AI-клиенты запрашивают эти STUN-серверы для обнаружения
 # публичного IP (ICE candidates). Перенаправление через прокси предотвращает утечку RU IP!
 # ==============================================================================
-  - DOMAIN,stun.l.google.com
-  - DOMAIN,stun1.l.google.com
-  - DOMAIN,stun2.l.google.com
-  - DOMAIN,stun3.l.google.com
-  - DOMAIN,stun4.l.google.com
-  - DOMAIN,stun.cloudflare.com
-  - DOMAIN-SUFFIX,stun.twilio.com
-  - DOMAIN-SUFFIX,stun.services.mozilla.com
-  - DST-PORT,3478
-  - DST-PORT,19302
-  - DST-PORT,19305
-  - DST-PORT,5349
   - DOMAIN-SUFFIX,stunprotocol.org
+  - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,v0.dev
+  - DOMAIN-SUFFIX,bolt.new
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,klingai.com
+  - DOMAIN-SUFFIX,runwayml.com
 # ==============================================================================
 # 3. АНТИ-ДЕТЕКТ, БРАУЗЕРНЫЙ ФИНГЕРПРИНТ, CAPTCHA И АНТИФРОД
 # Сервисы проверки среды браузера, аппаратных отпечатков и капчи, встроенные в AI:

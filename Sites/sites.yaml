@@ -341,7 +341,6 @@ payload:
   - DOMAIN-SUFFIX,xeon.com
   - DOMAIN-SUFFIX,pentium.com
   - DOMAIN-SUFFIX,thunderbolttechnology.net
-  - DOMAIN-KEYWORD,intel
 # AMD & NVIDIA (драйверы Adrenalin, GeForce Experience, Studio)
   - DOMAIN-SUFFIX,amd.com
   - DOMAIN-SUFFIX,amd.com.cn
@@ -525,16 +524,11 @@ payload:
   - DOMAIN-SUFFIX,wacom.com
   - DOMAIN-SUFFIX,wacom.eu
   - DOMAIN-KEYWORD,wacom
-# Sony & PlayStation (все сайты, сервисы, PSN и PS Store)
+# Sony (сайты, драйверы, поддержка; PlayStation и PSN вынесены в games.yaml)
   - DOMAIN-SUFFIX,sony.com
   - DOMAIN-SUFFIX,sony.net
   - DOMAIN-SUFFIX,sony-europe.com
   - DOMAIN-SUFFIX,sony-asia.com
-  - DOMAIN-KEYWORD,sony
-  - DOMAIN-SUFFIX,playstation.com
-  - DOMAIN-SUFFIX,playstation.net
-  - DOMAIN-SUFFIX,playstationnetwork.com
-  - DOMAIN-KEYWORD,playstation
 # LG Electronics (Smart TV, веб-сервисы и магазины приложений)
   - DOMAIN-SUFFIX,lg.com
   - DOMAIN-SUFFIX,lge.com
@@ -545,7 +539,8 @@ payload:
   - DOMAIN-SUFFIX,dacom.co.kr
   - DOMAIN-SUFFIX,kidc.net
   - DOMAIN-SUFFIX,uplus.co.kr
-  - DOMAIN-KEYWORD,lge
+  - DOMAIN-SUFFIX,lge.com
+  - DOMAIN-SUFFIX,lg.com
 # ==============================================================================
 # 10. КРИПТОВАЛЮТЫ И ФИНАНСЫ (COINBASE, KRAKEN, TRADINGVIEW, BESTCHANGE, BYBIT)
 # ==============================================================================
