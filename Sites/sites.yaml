@@ -307,7 +307,6 @@ payload:
   - DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,quora.com
   - DOMAIN-SUFFIX,quoracdn.net
-  - DOMAIN-SUFFIX,linktr.ee
   - DOMAIN-SUFFIX,cwer.ws
   - DOMAIN-SUFFIX,fmhy.net
   - DOMAIN-SUFFIX,fmhy.lol
