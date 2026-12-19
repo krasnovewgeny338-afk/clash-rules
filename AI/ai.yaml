@@ -103,6 +103,7 @@ payload:
   - DOMAIN,identitytoolkit.googleapis.com
   - DOMAIN,passkeys.google.com
   - DOMAIN,apis.google.com
+  - DOMAIN,jetski-webchannel.googleapis.com
 # Microsoft Live / Azure SSO (для GitHub Copilot и входа в OpenAI через Microsoft)
   - DOMAIN,login.microsoftonline.com
   - DOMAIN,login.live.com
