@@ -62,20 +62,6 @@ payload:
   - DOMAIN-SUFFIX,playartifact.com
   - DOMAIN-SUFFIX,underlords.com
   - DOMAIN-SUFFIX,playdeadlock.com
-    # CDN скачивания игр и обновлений Steam (SteamPipe / Valve / Akamai / Fastly / Cloudflare)
-  - DOMAIN-SUFFIX,steamcontent.com
-  - DOMAIN-SUFFIX,steamcontent.akadns.net
-  - DOMAIN-SUFFIX,steampipe.akamaized.net
-  - DOMAIN-SUFFIX,steampipe-kr.akamaized.net
-  - DOMAIN-SUFFIX,steampipe-partner.akamaized.net
-  - DOMAIN-SUFFIX,dl.steam.clngaa.com
-  - DOMAIN-SUFFIX,dl.steam.ksyna.com
-  - DOMAIN-SUFFIX,st.dl.eccdnx.com
-  - DOMAIN-SUFFIX,st.dl.bscstorage.net
-  - DOMAIN-SUFFIX,st.dl.pinyuncloud.com
-  - DOMAIN-SUFFIX,xz.pphimalayanrt.com
-  - DOMAIN-KEYWORD,steamcontent
-  - DOMAIN-KEYWORD,steampipe
 # ==============================================================================
 # 2. XBOX & MICROSOFT GAMING (XBOX LIVE, GAME PASS, CLOUD, BETHESDA, MINECRAFT)
 # ==============================================================================
@@ -668,3 +654,71 @@ payload:
   - DOMAIN-SUFFIX,rdatasvc.net
   - DOMAIN-SUFFIX,geforcenow.com
   - DOMAIN-SUFFIX,helpshift.com
+# ==============================================================================
+# 22. CDN СКАЧИВАНИЯ ИГР, ПАТЧЕЙ И МОДОВ (ВСЕ ОСНОВНЫЕ ПЛАТФОРМЫ)
+# ==============================================================================
+# Steam / Valve (SteamPipe, Valve/Akamai/Fastly/Cloudflare кэш-серверы)
+  - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN-SUFFIX,steamcontent.akadns.net
+  - DOMAIN-SUFFIX,steampipe.akamaized.net
+  - DOMAIN-SUFFIX,steampipe-kr.akamaized.net
+  - DOMAIN-SUFFIX,steampipe-partner.akamaized.net
+  - DOMAIN-SUFFIX,dl.steam.clngaa.com
+  - DOMAIN-SUFFIX,dl.steam.ksyna.com
+  - DOMAIN-SUFFIX,st.dl.eccdnx.com
+  - DOMAIN-SUFFIX,st.dl.bscstorage.net
+  - DOMAIN-SUFFIX,st.dl.pinyuncloud.com
+  - DOMAIN-SUFFIX,xz.pphimalayanrt.com
+  - DOMAIN-KEYWORD,steamcontent
+  - DOMAIN-KEYWORD,steampipe
+# Xbox / PC Game Pass / Microsoft Store (загрузка игр в приложении Xbox и на консолях)
+  - DOMAIN-SUFFIX,xb.delivery.microsoft.com
+  - DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
+  - DOMAIN-SUFFIX,tlu.dl.delivery.mp.microsoft.com
+  - DOMAIN-SUFFIX,xboxlive.cn
+  - DOMAIN-SUFFIX,bethesda-net.akamaized.net
+# Epic Games Store (Fastly/Akamai CDN загрузок без слова "epicgames" в домене)
+  - DOMAIN-SUFFIX,egdownload.fastly-edge.com
+  - DOMAIN-SUFFIX,epic-games-download1.akamaized.net
+  - DOMAIN-SUFFIX,epicgamescdn.com
+# Blizzard / Battle.net (основные зеркала скачивания blzddist2/3/b/kr)
+  - DOMAIN-KEYWORD,blzddist
+  - DOMAIN-SUFFIX,blzstatic.cn
+# Ubisoft Connect (медиа и CDN загрузок без слова "ubisoft")
+  - DOMAIN-SUFFIX,ubistatic-a.akamaihd.net
+  - DOMAIN-SUFFIX,ubistatic2-a.akamaihd.net
+  - DOMAIN-SUFFIX,ubistatic3-a.akamaihd.net
+  - DOMAIN-SUFFIX,ubi-cdn.akamaized.net
+# EA App / Origin (доп. Akamai CDN)
+  - DOMAIN-SUFFIX,ea-a.akamaihd.net
+  - DOMAIN-SUFFIX,eaassets.akamaized.net
+# Sony PlayStation & Nintendo (доп. Akamai/CDN зеркала загрузок)
+  - DOMAIN-SUFFIX,playstation.sony.akadns.net
+  - DOMAIN-SUFFIX,sonyentertainmentnetwork.com.edgesuite.net
+  - DOMAIN-SUFFIX,dl.playstation.net.edgesuite.net
+  - DOMAIN-SUFFIX,playstation-net.akamaized.net
+  - DOMAIN-SUFFIX,psn-cdn.com
+  - DOMAIN-SUFFIX,nintendo.net.edgesuite.net
+# Rockstar Games Launcher
+  - DOMAIN-SUFFIX,rockstar-games.akamaized.net
+# GOG Galaxy
+  - DOMAIN-SUFFIX,gogalaxy.com
+  - DOMAIN-SUFFIX,gogcdn.net
+  - DOMAIN-SUFFIX,gog-cdn.akamaized.net
+  - DOMAIN-SUFFIX,cdn-l-gog.akamaized.net
+# Wargaming (WGC) & Gaijin (War Thunder / Enlisted)
+  - DOMAIN-SUFFIX,wgcdn.co
+  - DOMAIN-SUFFIX,wargaming-net.akamaized.net
+  - DOMAIN-SUFFIX,gaijin.s.llnwi.net
+  - DOMAIN-SUFFIX,gaijin.akamaized.net
+# HoYoverse (HoYoPlay) & Kuro Games (Wuthering Waves Global CDN)
+  - DOMAIN-SUFFIX,hoyoverse.akamaized.net
+  - DOMAIN-SUFFIX,aki-game.net
+  - DOMAIN-SUFFIX,kurogame.com
+  - DOMAIN-SUFFIX,kurogame-service.com
+# Escape from Tarkov (BSG Launcher) & Path of Exile 1/2 (патчи)
+  - DOMAIN-SUFFIX,eft-store.com
+  - DOMAIN-SUFFIX,poecdn.com
+# Загрузка модов (CurseForge CDN + NexusMods CDN)
+  - DOMAIN-SUFFIX,forgecdn.net
+  - DOMAIN-SUFFIX,nexus-cdn.com
